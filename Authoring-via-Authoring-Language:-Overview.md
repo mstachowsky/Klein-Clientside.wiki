@@ -1,0 +1,9 @@
+# Overview
+
+Authoring new content using Klein's authoring language is currently a mix between Markdown and some specific directives that are unique to Klein.
+
+There are two major concepts to understand: Text, directives, and environments.  Text is simply the content that you want to provide to the students.  Directives form the core of the authoring language.  These instruct the parsing scripts on how to modify text for enhanced display or enhanced functionality.  Environments are special directives that can themselves contain other directives, and being within a particular environment affects the display properties of the text and directives within that environment.
+
+## List of Directives
+
+In the list below, all directives with an asterisk (\*) are environment directives.
