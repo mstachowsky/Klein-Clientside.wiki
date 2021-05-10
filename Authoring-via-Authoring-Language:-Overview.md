@@ -9,8 +9,8 @@ There are two major concepts to understand: Text, directives, and environments. 
 ### Environment Directives
 
 - [[!bookVariables|variables]] - The !bookVariables environment holds all variable declarations.  Ended via !bookVariables.  See [[this page|variables]] for more detail.
-- [[!Book|Book]] - The !Book environment holds the contents that are seen by students.  Ended using !endBook directive.
-- [[!Page|Page]] - The !Page environment holds the text of a single page in a book.  All content that students see must be within a !Page, and that page must be within a !Book.  Ended using !endPage directive.
+- [[!Book|Setting Up a Book]] - The !Book environment holds the contents that are seen by students.  Ended using !endBook directive.
+- [[!Page|Setting Up a Book]] - The !Page environment holds the text of a single page in a book.  All content that students see must be within a !Page, and that page must be within a !Book.  Ended using !endPage directive.
 - [[!checkpoint|checkpoint]] - The !checkpoint directive holds all text in a checkpoint, which applies special formatting to make the text within stand out.  Ended using !endCheckpoint directive.
 - [[!list and !oList|lists]] - There are two list environments.  !list is an unordered list, !oList is an ordered (numbered) list.  Both are ended via !endList, and both may contain other lists.  See [[lists]] for more details.
 - [[!multipleChoice|multipleChoice]] - An environment for defining multiple choice questions. Ended using !endMultipleChoice directive, and includes !option directives for specifying the options in a multiple choice question.
@@ -21,7 +21,7 @@ There are two major concepts to understand: Text, directives, and environments. 
 A non-display directive is a directive that modifies the underlying components of a book, but may not be displayed as-is.
 
 - [[!var|variables]] - declare a new variable.  See [[this page|variables]] for working with and declaring variables.
-- [[!addPage|addPage]] - adds a new page from a separate file.  Useful when working with large books
+- [[!addPage|Setting Up a Book]] - adds a new page from a separate file.  Useful when working with large books
 - [[!ans|ans]] - the answerbox directive.  Enables the creation of text and numeric input answer boxes.
 - [[!option|multipleChoice]] - options in a multiple choice question
 
