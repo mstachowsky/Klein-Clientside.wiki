@@ -14,8 +14,13 @@ Klein is set up to work with the following folder structure:
      - `devRoot`: A folder containing sub-folders that contain the book authoring files you will be working on.  You will not make new folders here by hand.  This is the `devRoot` folder used by the script `createNewBook.py` to create new book files.  Within this folder must be the following file:
           - `parseToJSON.py`: Turns a md file into a bk file for display
 - `bookRoot`: A folder that will contain other folders that contain the processed book files, the HTML files, and their resources, as well as various Klein scripts.  Within this folder should also be:
-    - `css`: A folder holding Klein's CSS files
-    - `scripts`: A folder holding Klein's scrips
+    - `css`: must contain: 
+         - `kleinStyle.css`
+    - `scripts`: A folder holding Klein's scripts.  It must include:
+         - `answerableComponent.js`
+         - `checkForText.js`
+         - `kleinCore.js`
+         - `math.js`
 
 ### The `config.ini` file
 
