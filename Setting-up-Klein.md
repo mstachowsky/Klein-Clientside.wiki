@@ -11,6 +11,7 @@ Klein is set up to work with the following folder structure:
 - `dev`: A folder that will contains all authoring-dependent files.  Within this folder should also be:
      - `config.ini`: the configuration file (see below)
      - `createNewBook.py`: the Python script that creates a new book and sets up appropriate folders for them
+     - `TemplateHTML.html`: the HTML template file that is modified by `createNewBook.py` to display the correct book upon creation
      - `devRoot`: A folder containing sub-folders that contain the book authoring files you will be working on.  You will not make new folders here by hand.  This is the `devRoot` folder used by the script `createNewBook.py` to create new book files.  Within this folder must be the following file:
           - `parseToJSON.py`: Turns a md file into a bk file for display
 - `bookRoot`: A folder that will contain other folders that contain the processed book files, the HTML files, and their resources, as well as various Klein scripts.  Within this folder should also be:
