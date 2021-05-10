@@ -6,4 +6,5 @@ There are two major concepts to understand: Text, directives, and environments. 
 
 ## List of Directives
 
-In the list below, all directives with an asterisk (\*) are environment directives.
+- !Book - Environment directive.  The !Book environment holds the contents that are seen by students
+- 
