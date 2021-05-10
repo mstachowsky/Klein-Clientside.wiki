@@ -1,6 +1,6 @@
 # Overview
 
-Usually you should not be doing all of the steps required to set up a book manually.  Instead, you should set the appropriate paths in the `config.ini` file (see [[setting up Klein]] for more information) then run the file `createNewBook.py` using the following syntax:
+Usually you should not be doing all of the steps required to set up a book manually.  Instead, you should set the appropriate paths in the `config.ini` file (see [[Setting up Klein]] for more information) then run the file `createNewBook.py` using the following syntax:
 
 `python createNewBook.py bookName`
 
