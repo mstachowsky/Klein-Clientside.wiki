@@ -10,5 +10,5 @@ Note: This list is incomplete
 
 - [[!Book|Book]] - Environment directive.  The !Book environment holds the contents that are seen by students.
 - !endBook - defines the end of a Book environment.  See [[!Book|Book]] for more details.
-- !Page - Environment directive.  The !Page environment holds the contents of a single page in a book.  All content that students see must be within a !Page, and that page must be within a !Book.  
+- [[!Page|Page]] - Environment directive.  The !Page environment holds the contents of a single page in a book.  All content that students see must be within a !Page, and that page must be within a !Book.  
 - !endPage - defines the end of a Page environment.  See [[!Page|Page]] for more details.
