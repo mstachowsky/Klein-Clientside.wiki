@@ -10,7 +10,7 @@ If you want an entire line to be formatted as code, putting `!code` at the begin
 
 Three backticks (\`\`\`) at the start and end of a string will enclose inline code.  This puts the code directly into the line.  This can be used instead of the !code directive if you wish, and is much more helpful for writing code in other lines of text.  For instance, if you want to call attention to a function name, you would use inline code:
 
-` This is an example using inline \`\`\`code\`\`\` `
+This is an example using inline \`\`\`code\`\`\` 
 
 This would render as:
 
