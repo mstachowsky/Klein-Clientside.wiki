@@ -50,3 +50,23 @@ When you are writing text that students will see, you simply refer to your varia
 Upon page load, the student will see: "The value of x is 3.2".
 
 Variables display in MathJax as well, so in this example an equation such as $y = 2^{%x}$ will render with 3.2 in the exponent.
+
+## Inline equation using variables
+
+It is possible to show the resulting value from an equation anywhere within the document by using the following syntax within text. 
+
+`eqn:{your equation [, assign variable]}`
+
+This will be rendered as the resulting value of the equation, and can be optionally saved as a book variable. 
+
+An example can be seen below.
+
+```
+This is some text. The voltage of the battery is eqn:{%x / %y, %z}V.
+```
+
+If `%x` was assigned a value of 10 and `%y` was assigned a value of 2, a new book variable called `%z` will be created with a value of 5.
+
+On the webpage it will appear like below
+
+>> This is some text. The voltage of the battery is 5V.
