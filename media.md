@@ -1,0 +1,15 @@
+# The !img and !video directives
+
+These two directives must be on their own line.  The syntax is:
+
+`!img imgSrc.extension width height id`
+
+or
+
+`!video videoSrc.extension width height id`
+
+`imgSrc.extension` is the image source (similar for `videoSrc.extension`).  It is identical to what is used in HTML and can include a directory path.  It is not given in quotes.
+
+`width` and `height` are width and height in pixels.  Height is required at the moment for legacy reasons, but will be made optional in the future.  
+
+`id` is an ID string.  It must be present at the moment but again will be made optional in the future.
