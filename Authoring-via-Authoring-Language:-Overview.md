@@ -45,4 +45,4 @@ Klein uses a Markdown-like syntax formatting.  Currently, the following formatti
 
 ### Formatting inline equations
 
-At times you may want to write an equation that updates on page load, using variables.  This is achieved via a special escape sequence.  See [[This page|Inline Equations]] for details.
+At times you may want to write an equation that updates on page load, using variables.  This is achieved via a special escape sequence.  See [[This page|variables]] for details.
