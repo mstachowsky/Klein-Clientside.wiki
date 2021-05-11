@@ -42,3 +42,7 @@ Klein uses a Markdown-like syntax formatting.  Currently, the following formatti
 - Use `**` double asterisks for **bold**
 - use `***` triple asterisks for ***bold italic***
 - Define headers using number signs.  `#` is equivalent to `<h1>` in HTML, `##` = `<h2>` etc until `####`.
+
+### Formatting inline equations
+
+At times you may want to write an equation that updates on page load, using variables.  This is achieved via a special escape sequence.  See [[This page|Inline Equations]] for details.
