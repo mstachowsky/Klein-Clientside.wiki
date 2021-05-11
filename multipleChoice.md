@@ -1,4 +1,4 @@
-# Multiple Choice: the `!multipleChoice` and `!endMultipleChoice` directives
+# Multiple Choice Questions
 
 Each multiple choice question must begin with `!multipleChoice correctChoice id [: question text]` and end with `!endMultipleChoice`. 
 
@@ -14,6 +14,8 @@ To create an option use the following syntax.
 `!option some text` 
 
 In the options text, declared variables and equations can be used. See inline equations above for details of use. 
+
+## Example
 
 A full multiple choice example is as follows. 
 
