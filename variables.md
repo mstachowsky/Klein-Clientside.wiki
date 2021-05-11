@@ -41,3 +41,12 @@ This will create variables with the names `%x`, `%y`, and `%z`. `%x` will have a
 
 All randomizations occur on webpage load. 
 
+## Using variables in text
+
+When you are writing text that students will see, you simply refer to your variables by name and they will be replaced by their values on page load.  For example, if you have a variable `%x` whose value on page load happens to be 3.2, you may have a line of text that says:
+
+`The value of x is %x`
+
+Upon page load, the student will see: "The value of x is 3.2".
+
+Variables display in MathJax as well, so in this example an equation such as $y = 2^{%x}$ will render with 3.2 in the exponent.
