@@ -28,3 +28,7 @@ Klein is currently at version 0.9 and is feature-complete for V1.0.  However, th
 - Responsive pages - This is probably the biggest thing.  Klein displays very poorly on mobile, if you have long page titles they get cut off, and generally speaking the formatting is poor when tested on multiple screen sizes.
 
 - createNewBook.py needs to be fixed so that it works on both Windows and Linux
+
+## The road to V1.1
+
+V1.1 will be all about getting an authoring environment set up so that we don't need to code in Markdown anymore.  This will focus around getting an editor up and running in some useful way.  Ideally this will be a web-based editor based on what is already written.
