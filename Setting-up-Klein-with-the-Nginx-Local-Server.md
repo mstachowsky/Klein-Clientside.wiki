@@ -12,7 +12,7 @@ NOTE: Do this after the folder structure is created but before the config.ini is
 3. Check all the boxes and click install
 4. Click close
 ## Klein Folder Structure Continued
-1. After following the folder structure steps the Klein-Clientside folder should have 5 items: bookRoot, dev, serverside, dev, README, LICENCE
+1. After following the folder structure steps [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein) the Klein-Clientside folder should have 5 items: bookRoot, dev, serverside, dev, README, LICENCE
 2. Create a new folder in the Klein-Clientside folder called Klein
 3. Move all existing folders/files (bookRoot, dev, serverside, dev, README, LICENCE) into Klein
 ## Nginx Folder Structure and Configuration
@@ -50,7 +50,7 @@ server {
         }
 ```
 ## Updating the config.ini and Opening Books
-1. Configure the config.ini file following the steps of the wiki 
+1. Configure the config.ini file following the steps [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein) 
    * htmlpath would be http://localhost:5000/bookRoot
    * NOTE: http is good for localhost but not for anything over the internet, to host the server using https, you will have to figure it out, otherwise it is recommended to use http.
 2. After learning to create a book [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-Up-a-Book):
