@@ -1,0 +1,58 @@
+# Setting up Klein with the Nginx Local Server
+NOTE: Do this after the folder structure is created but before the config.ini is adjusted.
+## Setting up Nginx
+1. Go here and download the Mainline version of Nginx: http://nginx.org/en/docs/windows.html
+   * Use this tutorial if there is any trouble: https://www.youtube.com/watch?v=C_0yEMHDm5w
+## Installing Python3 (if you haven't already)
+1. Install Python3 using this link: https://www.python.org/downloads/
+   * Use this tutorial if there is any trouble: https://www.youtube.com/watch?v=uDbDIhR76H4
+### Addition Setup Help
+1. After launching the python setup click the add python to PATH checkbox and then customize the installation
+2. Check all the boxes and click next
+3. Check all the boxes and click install
+4. Click close
+## Klein Folder Structure Continued
+1. After following the folder structure steps the Klein-Clientside folder should have 5 items: bookRoot, dev, serverside, dev, README, LICENCE
+2. Create a new folder in the Klein-Clientside folder called Klein
+3. Move all existing folders/files (bookRoot, dev, serverside, dev, README, LICENCE) into Klein
+## Nginx Folder Structure and Configuration
+1. Move all the Nginx folders/files into the Klein-Clientside
+2. The Klein-Clientside should now have the following items: conf, contrib, docs, html, Klein, logs, temp, and nginx.exe
+### Configuring Nginx
+1. Open conf/nginx.conf and edit the following lines:
+```
+server {
+        listen       80;
+        server_name  localhost;
+
+        #charset koi8-r;
+
+        #access_log  logs/host.access.log  main;
+
+        location / {
+            root   html;
+            index  index.html index.htm;
+        }
+```
+to look like this:
+```
+server {
+        listen       5000;
+        server_name  localhost:5050;
+
+        #charset koi8-r;
+
+        #access_log  logs/host.access.log  main;
+
+        location / {
+            root   Klein;
+            index  index.html index.htm;
+        }
+```
+## Updating the config.ini and Opening Books
+1. Configure the config.ini file following the steps of the wiki 
+   * htmlpath would be http://localhost:5000/bookRoot
+   * NOTE: http is good for localhost but not for anything over the internet, to host the server using https, you will have to figure it out, otherwise it is recommended to use http.
+2. After following the wiki and creating a book:
+   * Run Nginx
+   * Go to http://localhost:5000/bookRoot/locationOfBook/res/nameOfBook.html to access the book
