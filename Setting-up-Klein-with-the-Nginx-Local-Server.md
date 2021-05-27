@@ -53,6 +53,6 @@ server {
 1. Configure the config.ini file following the steps of the wiki 
    * htmlpath would be http://localhost:5000/bookRoot
    * NOTE: http is good for localhost but not for anything over the internet, to host the server using https, you will have to figure it out, otherwise it is recommended to use http.
-2. After following the wiki and creating a book:
+2. After learning to create a book [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-Up-a-Book):
    * Run Nginx
    * Go to http://localhost:5000/bookRoot/locationOfBook/res/nameOfBook.html to access the book
