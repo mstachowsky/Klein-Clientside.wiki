@@ -8,9 +8,21 @@ NOTE: Do this after the [folder structure](https://github.com/mstachowsky/Klein-
    * Use this tutorial if there is any trouble: https://www.youtube.com/watch?v=uDbDIhR76H4
 ### Addition Setup Help
 1. After launching the python setup click the add python to PATH checkbox and then customize the installation
+
+![](https://tecadmin.net/wp-content/uploads/2016/07/install-python-2-300x186@2x.png)
+
 2. Check all the boxes and click next
-3. Check all the boxes and click install
+
+![](https://tecadmin.net/wp-content/uploads/2016/07/install-python-3-300x186@2x.png)
+
+3. Check the install for all users box and click install
+
+![](https://tecadmin.net/wp-content/uploads/2016/07/install-python-4-300x186@2x.png)
+
 4. Click close
+
+![](https://tecadmin.net/wp-content/uploads/2016/07/install-python-5-300x186@2x.png)
+
 ## Klein Folder Structure Continued
 1. After following the folder structure steps [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein) the Klein-Clientside folder should have 5 items: bookRoot, dev, serverside, dev, README, LICENCE
 2. Create a new folder in the Klein-Clientside folder called Klein
