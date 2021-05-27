@@ -14,7 +14,7 @@ NOTE: Do this after the [folder structure](https://github.com/mstachowsky/Klein-
 ## Klein Folder Structure Continued
 1. After following the folder structure steps [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein) the Klein-Clientside folder should have 5 items: bookRoot, dev, serverside, dev, README, LICENCE
 2. Create a new folder in the Klein-Clientside folder called Klein
-3. Move all existing folders/files (bookRoot, dev, serverside, dev, README, LICENCE) into Klein
+3. Move all existing folders/files (bookRoot, dev, serverside, README, LICENCE) into Klein
 ## Nginx Folder Structure and Configuration
 1. Move all the Nginx folders/files into the Klein-Clientside
 2. The Klein-Clientside should now have the following items: conf, contrib, docs, html, Klein, logs, temp, and nginx.exe
