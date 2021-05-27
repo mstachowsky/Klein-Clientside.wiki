@@ -23,6 +23,8 @@ Klein is set up to work with the following folder structure:
          - `kleinCore.js`
          - `math.js`
 
+Now that the folder structure is set up go [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein-with-the-Nginx-Local-Server) to set up Klein with the Nginx local server before configuring the `config.ini` file
+
 ### The `config.ini` file
 
 This file must contain the following lines.  It is best to modify the one supplied in this repository:
