@@ -53,3 +53,64 @@ Here is an example of the syntax to nest lists.  In this example I nest an order
      !item This item follows the last list
 !endList
 ```
+
+# JSON Update Branch
+## Unordered Lists
+All of the following can be used to create an unordered list: \* \+ \-
+
+\* item 1
+
+\+ item 2
+
+\- item 3 
+
+will render as:
+
+* item 1
++ item 2
+- item 3 
+
+## Ordered Lists
+Numbering items will create an ordered list like this:
+
+1\. item 1
+
+2\. item 2
+ 
+3\. item 3
+
+will render as:
+
+1. item 1
+2. item 2 
+3. item 3
+
+
+## Nested List Examples:
+### Unordered inside ordered:
+
+1\. item 1
+
+\* sub item 1
+
+\+ sub item 2
+
+\- sub item 3
+
+2\. item 2
+
+3\. item 3
+
+### Ordered inside unordered:
+
+\* item 1
+
+1\. sub item 1
+
+2\. sub item 2
+
+3\. sub item 3
+
+\+ item 2
+
+\- item 3
