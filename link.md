@@ -23,7 +23,7 @@ This will render as the html:
 ## Inline Links
 Inline links can be used using the following syntax: `[Link Text](Link)`
 
-Example: `This is an inline link [I'm an inline-style link](https://www.google.com) that was an inline link` would render as 
+Example: `Using an inline link would look like [this](https://www.google.com).` would render as 
 
-This is an inline link [I'm an inline-style link](https://www.google.com) that was an inline link
+Using an inline link would look like [this](https://www.google.com).
 
