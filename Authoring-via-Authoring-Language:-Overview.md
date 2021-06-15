@@ -33,6 +33,7 @@ A display directive defines something that will be directly displayed to the stu
 - [[!link|link]] - insert a link.  There is an alternative syntax for inline links.  See [[this page|link]] for details.
 - !brk - insert a link break.  This is equivalent to a `<br>` HTML tag
 - [[!code|code]] - insert block code.  There is an alternative syntax for inline code.  See [[this page|code]] for details.
+- [[horizontal line|Horizontal Lines]] - Using 3 or more hyphens, asterisks, or underscores will render a horizontal line. See [[this page|Horizontal Lines]] for more details.
 
 ## Formatting
 
