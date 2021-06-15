@@ -1,5 +1,5 @@
 # JSON Update Branch
-Using 3 or more hyphens, asterisks, or underscores will render a horizontal line:
+Using 3 or more hyphens, asterisks, or underscores will render a horizontal line.
 
 ```
 Three or more...
