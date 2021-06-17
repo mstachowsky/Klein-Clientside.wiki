@@ -85,6 +85,28 @@ will render as:
 2. item 2 
 3. item 3
 
+## Sub Lists
+Using 2 periods before the beginning of the list syntax will create a sublist. 
+
+1\. item 1
+
+..* sub item
+
+2\. item 2
+
+..1. sub item
+ 
+3\. item 3
+
+will render as:
+
+1. item 1
+   * sub item
+2. item 2 
+
+      1\. sub item
+3. item 3
+
 
 ## Nested List Examples:
 ### Unordered inside ordered:
