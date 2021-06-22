@@ -2,7 +2,7 @@
 
 ## Setting up Klein: Clientside Only
 
-It is assumed that you have a web server that is capable of serving HTML, Javascript, and CSS web pages.  For Clientside only setup no database servers are required.  
+It is assumed that you have a web server that is capable of serving HTML, Javascript, and CSS web pages.  For Clientside only setup no database servers are required.  If you do not have such a server and are using a Microsoft Windows computer, instructions on how to set up Klein in a local development environment using the nginx web server are available.  Follow the instructions on setting up the folder structure below first, then go [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein-with-the-Nginx-Local-Server) to set up the rest.
 
 ### Folder Structure
 
