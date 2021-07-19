@@ -9,6 +9,7 @@ There are two major concepts to understand: Text, directives, and environments. 
 ### Environment Directives
 
 - [[!bookVariables|variables]] - The !bookVariables environment holds all variable declarations.  Ended via !bookVariables.  See [[this page|variables]] for more detail.
+- [[!Assignment|Assignment Directive]] - The !Assignment environment holds assignments that can be done by students. See [[this page|Assignment Directive]] for more detail and related environments.
 - [[!Book|Setting Up a Book]] - The !Book environment holds the contents that are seen by students.  Ended using !endBook directive.
 - [[!Page|Setting Up a Book]] - The !Page environment holds the text of a single page in a book.  All content that students see must be within a !Page, and that page must be within a !Book.  Ended using !endPage directive.
 - [[!checkpoint|checkpoint]] - The !checkpoint directive holds all text in a checkpoint, which applies special formatting to make the text within stand out.  Ended using !endCheckpoint directive.
