@@ -54,3 +54,11 @@ For example let's say we have a markdown file called "test", and a folder called
 **Syntax**: `!score scoreNumber`
 
 The text "scoreNumber" is the value of the corresponding input. It is displayed with the feedBack of that question input. If it is left black the value of the question will be 1.
+
+## The !feedback Directive
+
+**Syntax**: `!feedback`
+
+**Ending Tag:** `!endFeedback`
+
+The text "scoreNumber" is the value of the corresponding input. It is displayed with the feedBack of that question input. If it is left black the value of the question will be 1.
