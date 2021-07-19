@@ -24,7 +24,7 @@ Question environments let you edit the content for an Assignment in a single fil
 
 The Question Group directive works exactly like the `!Question` directive except it encloses other `!Question` directives and displays one of them randomly.
 
-## The `!addQuestion` directive 
+## The !addQuestion Directive 
 
 To use this directive, first create a file with the \*.pg file extension, and populate the file as you would a question or question group page in an assignment file.  Inside that file must be a single Question or Question Group environment, to which you add text. Then in your book file use !addQuestion [path to question/questionGroup]. !addQuestion can be used to add questions to an assignment, add questions to a question group, or add a question group to an assignment.
 
@@ -48,3 +48,9 @@ For example let's say we have a markdown file called "test", and a folder called
 
   !endQuestion
   ```
+
+## The !score Directive
+
+**Syntax**: `!score scoreNumber`
+
+The text "scoreNumber" is the value of the corresponding input. It is displayed with the feedBack of that question input. If it is left black the value of the question will be 1.
