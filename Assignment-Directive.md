@@ -12,7 +12,7 @@ The text string "AssignmentName" may contain spaces and special characters.  It 
 
 The text string "QuestionName" may contain spaces and special characters. It is best to keep it short since it will be displayed on a sidebar of limited width.  It is optional.  If your question page does not have a name then it will be assigned a numerical question number, starting at 1 and incrementing each time a new Question environment is created, even if the other environments have names.
 
-Note for each input in a question, there must be a `!score`, and `!feedback` directive.
+Note for each input in a question, there must be a corresponding `!score`, and `!feedback` directive even if they are blank.
 
 Question environments let you edit the content for an Assignment in a single file.  However, for very long files or files where there will be re-use of content, this is not a good idea.  Instead, it is best to use a Question file and add it via the !addQuestion directive.
 
