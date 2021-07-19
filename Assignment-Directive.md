@@ -61,4 +61,4 @@ The text "scoreNumber" is the value of the corresponding input. It is displayed 
 
 **Ending Tag:** `!endFeedback`
 
-The text "scoreNumber" is the value of the corresponding input. It is displayed with the feedBack of that question input. If it is left black the value of the question will be 1.
+The feedback tags enclose feedback corresponding to a question input. Both the score and feedback only show up once their corresponding question has been attempted.
