@@ -14,16 +14,16 @@ or
 
 `id` is an ID string.  It must be present at the moment but again will be made optional in the future.
 
-# JOSN Update Branch
+# Markdown Update
 ## Inline Images
 The syntax for inline images would look like this: `![alt text](Image Location)`
 
-In use this line `![logo](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png)` would rendor as this:
+In use this line `![logo](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png)` would render like this:
 
 In use this line
 
 ![logo](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png)
 
-would rendor as this:
+would render like this:
 ## Inline Videos
 The syntax for inline videos would look like this: `[![alt text](Video Thumbnail)](Video Location)`
