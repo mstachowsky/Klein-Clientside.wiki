@@ -19,7 +19,7 @@ The address should be a full web address (https:////www. etc).  The inner text i
 This will render as the html:
 
 `<a href = https://www.google.ca target="_blank" id="googleOID">This is a link to google <\a>`
-# JSON Update Branch
+# Markdown Update
 ## Inline Links
 Inline links can be used using the following syntax: `[Link Text](Link)`
 
