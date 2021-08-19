@@ -1,4 +1,4 @@
-# JSON Update Branch
+# Markdown Update
 ## Tables
 Tables can be used to hold equations, text, images, and more.
 The syntax to make a table is this:
