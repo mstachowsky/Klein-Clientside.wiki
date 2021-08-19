@@ -54,7 +54,7 @@ Here is an example of the syntax to nest lists.  In this example I nest an order
 !endList
 ```
 
-# JSON Update Branch
+# Markdown Update
 ## Unordered Lists
 All of the following can be used to create an unordered list: \* \+ \-
 
