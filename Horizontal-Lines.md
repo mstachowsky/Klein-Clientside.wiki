@@ -1,4 +1,4 @@
-# JSON Update Branch
+# Markdown Update
 Using 3 or more hyphens, asterisks, or underscores will render a horizontal line.
 
 ```
