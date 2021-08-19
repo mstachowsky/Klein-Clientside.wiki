@@ -16,7 +16,7 @@ This would render as:
 
 This is an example using inline `code`.
 
-# JSONUpdate Branch
+# Markdown Update
 ## Full Lines of Code
 
 If you want an entire line to be formatted as code, putting `!code` at the beginning of a line of text will render that text in courier new font with a grey background, to distinguish code from regular text
