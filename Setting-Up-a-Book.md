@@ -4,7 +4,11 @@ Usually you should not be doing all of the steps required to set up a book manua
 
 `python createNewBook.py bookName`
 
-where "bookName" is the name of your new book.  When that script is run, the following will happen:
+where "bookName" is the name of your new book.
+
+Note: "bookName" can also be a path to a book like `Folder/SubFolder/Bookname`. This will create a folder named "Folder" and a folder named "SubFolder" in "Folder", in which the book "Bookname" will be created.
+
+When that script is run, the following will happen:
 
 1. Three new folders are created.  They are `devRoot/bookName_dev`, `bookRoot/bookName`, and `bookRoot/bookName/res`
 2. A markdown file "bookName.md" is placed into the `devRoot/bookName_dev` folder.  This is where you do your authoring.
