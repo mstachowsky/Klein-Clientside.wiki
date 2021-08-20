@@ -15,7 +15,7 @@ There are two major concepts to understand: Text, directives, and environments. 
 - [[!checkpoint|checkpoint]] - The !checkpoint directive holds all text in a checkpoint, which applies special formatting to make the text within stand out.  Ended using !endCheckpoint directive.
 - [[!list and !oList|lists]] - There are two list environments.  !list is an unordered list, !oList is an ordered (numbered) list.  Both are ended via !endList, and both may contain other lists.  See [[lists]] for more details.
 - [[!multipleChoice|multipleChoice]] - An environment for defining multiple choice questions. Ended using !endMultipleChoice directive, and includes !option directives for specifying the options in a multiple choice question.
-- [[Editor|Editor]] - The editor can be used to easily convert text into Kleins syntax
+- [[Editor|Editor]] - The editors can be used to easily convert text into Kleins syntax
 
 
 ### Non-Display Directives
