@@ -44,7 +44,7 @@ Unlike in Windows, where the nginx folders are all in one folder, nginx folders 
 ### Windows
 1. Move all the Nginx folders/files into the Klein-Clientside
 2. The Klein-Clientside should now have the following items: conf, contrib, docs, html, Klein, logs, temp, and nginx.exe
-### Configuring Nginx
+## Configuring Nginx
 
 ### MacBook
 Open `/opt/homebrew/etc/nginx/nginx.conf` and edit the following lines:
