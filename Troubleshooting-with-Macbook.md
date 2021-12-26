@@ -19,9 +19,13 @@ If not, then there could be already another nginx server running on that port.
 
 # Getting a blank screen 
 This means that the html file is not referencing the url that leads to the .bk file.
-Go to the directory where your bookName.html file is. Then run vi bookName.html.
-If at the end of the html file and at the end of the url, it says “bookName\.bk”, you need to remove that \.
-This is why you need to remove that re.escape() function in createNewBook.py.
+1. Go to the directory where your bookName.html file is.
+2. Run `vi bookName.html` or whatever the name of your file is.
+If at the end of the html file and at the end of the url, it says “bookName\.bk”, you need to remove that `\`.
+
+This is why you needed to remove that re.escape() function in createNewBook.py.
+
+You can do that [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-Up-a-Book#macbook)
 # No permission to file. 
 Go to the directory where the file is stored, and input this in the terminal.
 `chmod 755 foldername`
