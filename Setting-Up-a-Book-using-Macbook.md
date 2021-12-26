@@ -1,4 +1,4 @@
-#Overview
+# Overview
 
 Firstly, there are some changes you need to make to the createNewBook.py file in order to create the .bk file successfully. 
 1. Remove the re.escape function in line 115. This creates a backslash between the bookName and .bk which we don’t want.
