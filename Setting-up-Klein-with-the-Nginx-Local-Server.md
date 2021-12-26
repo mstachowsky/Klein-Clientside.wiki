@@ -1,4 +1,4 @@
-NOTE: Do this after the [folder structure](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein#folder-structure) is created but before the [config.ini is adjusted](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein#the-configini-file).
+NOTE: Do this after cloning the repo, recreating the [folder structure](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein#folder-structure) but before the [config.ini is adjusted](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein#the-configini-file).
 ## Setting up Nginx
 1. Go here and download the Mainline version of Nginx: http://nginx.org/en/docs/windows.html
    * Use this tutorial if there is any trouble: https://www.youtube.com/watch?v=C_0yEMHDm5w
