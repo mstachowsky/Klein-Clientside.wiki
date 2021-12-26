@@ -18,7 +18,7 @@ If not, then there could be already another nginx server running on that port.
 4. Try restarting nginx by putting `sudo nginx` into the terminal. If the terminal does nothing, THAT’S GOOD! This means your nginx server is running. Check using Step 1, 2, and 3.
 
 # Getting a blank screen 
-This means that the html file is not referencing the url that leads to the .bk file.
+This means that the html file may not be referencing the url that leads to the .bk file.
 1. Go to the directory where your bookName.html file is.
 2. Run `vi bookName.html` or whatever the name of your file is.
 If at the end of the html file and at the end of the url, it says “bookName\.bk”, you need to remove that `\`.
@@ -27,7 +27,7 @@ This is why you needed to remove that re.escape() function in createNewBook.py.
 
 You can do that [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-Up-a-Book#macbook).
 
-If not, then the html file is not referencing the css and the script folders properly.
+If not, then the html file may not be referencing the css and the script folders properly.
 
 Put the folders `css` and `scripts` in `/opt/homebrew/Cellar/nginx/1.21.4/Klein-Clientside/Klein/bookRoot`
 
