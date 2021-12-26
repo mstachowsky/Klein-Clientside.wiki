@@ -2,7 +2,7 @@ NOTE: Do this after cloning the repo and recreating the [folder structure](https
 ## Setting up Nginx
 ### MacBook
 1. If you haven’t already, download Homebrew by following the instructions on their website: https://brew.sh/
-   * Use this tutorial if there is any trouble: https://www.youtube.com/watch?v=C_0yEMHDm5w
+   * Use this tutorial if there is any trouble: https://www.youtube.com/watch?v=N-SDrN4G4lE&t=293s&ab_channel=ProgrammingKnowledge
    * At the end of the installation, there are two commands that you have to copy and paste into your terminal in order to use the ‘brew’ command.
 2. Run ‘brew install nginx’
 3. Nginx should now be running on port 8080. You can check this by going to http://localhost:8080.
