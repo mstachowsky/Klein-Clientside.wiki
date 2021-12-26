@@ -37,6 +37,7 @@ htmlPath = htmlPath
 ```
 
 Replace `devRootFolder` with the absolute path to `devRoot`
+
 Replace `bookRootFolder` with the absolute path to `bookRoot`
 
 Replace `htmlPath` with the web address to your server (htmlpath would be http://localhost:5000/bookRoot)
