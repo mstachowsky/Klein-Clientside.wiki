@@ -23,7 +23,7 @@ This means that the html file may not be referencing the url that leads to the .
 2. Run `vi bookName.html` or whatever the name of your file is.
 If at the end of the html file and at the end of the url, it says `bookName\.bk`, you need to remove that `\`.
 
-This is why you needed to remove that re.escape() function in createNewBook.py.
+This is why you needed to remove that `re.escape()` function in createNewBook.py.
 
 You can do that [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-Up-a-Book#macbook).
 
