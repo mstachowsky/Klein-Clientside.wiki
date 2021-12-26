@@ -22,6 +22,8 @@ Usually you should not be doing all of the steps required to set up a book manua
 
 where "bookName" is the name of your new book.
 
+***
+
 Note: "bookName" can also be a path to a book like `Folder/SubFolder/Bookname`. This will create a folder named "Folder" and a folder named "SubFolder" in "Folder", in which the book "Bookname" will be created.
 
 When that script is run, the following will happen:
