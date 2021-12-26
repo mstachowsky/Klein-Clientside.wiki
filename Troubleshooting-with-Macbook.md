@@ -25,7 +25,7 @@ If at the end of the html file and at the end of the url, it says “bookName\.b
 
 This is why you needed to remove that re.escape() function in createNewBook.py.
 
-You can do that [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-Up-a-Book#macbook)
+You can do that [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-Up-a-Book#macbook).
 # No permission to file. 
 Go to the directory where the file is stored, and input this in the terminal.
 `chmod 755 foldername`
