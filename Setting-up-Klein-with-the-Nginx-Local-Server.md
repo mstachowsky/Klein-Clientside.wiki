@@ -35,6 +35,13 @@ NOTE: Do this after cloning the repo and recreating the [folder structure](https
 2. Create a new folder in the Klein-Clientside folder called Klein
 3. Move all existing folders/files (bookRoot, dev, serverside, README, LICENCE) into Klein
 ## Nginx Folder Structure and Configuration
+### MacBook
+Unlike in Windows, where the nginx folders are all in one folder, nginx folders on a Macbook are located in different folders. 
+1. Move the Klein-Clientside folder to /opt/homebrew/Cellar/nginx/1.21.4 or whatever version of nginx you are using.
+2. Move the index.html that was originally in opt/homebrew/var/www into Klein-Clientside/Klein.
+3. The nginx/1.21.4 folder should now have the following items: bin, CHANGES, Homebrew.mxcl.nginx.plist, Homebrew.nginx.service, html, INSTALL_RECEIPT.json, Klein-Clientside, LICENSE, README, share.
+
+### Windows
 1. Move all the Nginx folders/files into the Klein-Clientside
 2. The Klein-Clientside should now have the following items: conf, contrib, docs, html, Klein, logs, temp, and nginx.exe
 ### Configuring Nginx
