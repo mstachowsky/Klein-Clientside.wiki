@@ -36,7 +36,11 @@ bookRoot =  bookRootFolder
 htmlPath = htmlPath
 ```
 
-Replace `devRootFolder` with the absolute path to `devRoot`, replace `bookRootFolder` with the absolute path to `bookRoot`, and replace `htmlPath` with the web address to your server.  For example, mstachowsky uses the web address `https://www.eng.uwaterloo.ca/~mstachow/books/`.  Then, a specific book's address might be: `https://www.eng.uwaterloo.ca/~mstachow/books/specificBook/res/specificBook.html`.  The `createNewBooks.py` file automatically adds the last part upon book creation. 
+Replace `devRootFolder` with the absolute path to `devRoot`
+Replace `bookRootFolder` with the absolute path to `bookRoot`
+Replace `htmlPath` with the web address to your server (* htmlpath would be http://localhost:5000/bookRoot)
+
+For example, mstachowsky uses the web address `https://www.eng.uwaterloo.ca/~mstachow/books/`.  Then, a specific book's address might be: `https://www.eng.uwaterloo.ca/~mstachow/books/specificBook/res/specificBook.html`.  The `createNewBooks.py` file automatically adds the last part upon book creation. 
 
 ## Setting up Klein: Server stuff
 
