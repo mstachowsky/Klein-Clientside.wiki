@@ -45,7 +45,40 @@ Unlike in Windows, where the nginx folders are all in one folder, nginx folders 
 1. Move all the Nginx folders/files into the Klein-Clientside
 2. The Klein-Clientside should now have the following items: conf, contrib, docs, html, Klein, logs, temp, and nginx.exe
 ### Configuring Nginx
-1. Open conf/nginx.conf and edit the following lines:
+
+### MacBook
+Open `/opt/homebrew/etc/nginx/nginx.conf` and edit the following lines:
+```
+server {
+        listen       8080;
+        server_name  localhost;
+
+        #charset koi8-r;
+
+        #access_log  logs/host.access.log  main;
+
+        location / {
+            root   html;
+            index  index.html index.htm;
+        }
+```
+to look like this:
+```
+server {
+        listen       5000;
+        server_name  localhost:5050;
+
+        #charset koi8-r;
+
+        #access_log  logs/host.access.log  main;
+
+        location / {
+            root   Klein-Clientside/Klein;
+            index  index.html index.htm;
+        }
+```
+### Windows
+Open conf/nginx.conf and edit the following lines:
 ```
 server {
         listen       80;
