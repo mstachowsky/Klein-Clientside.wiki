@@ -7,5 +7,7 @@ Firstly, there are some changes you need to make to the createNewBook.py file in
 4. Insert /devRoot into the parseFileContent in line 61.
 
 Next, set the appropriate paths in the config.ini file (see Setting up Klein for more information) then run the file createNewBook.py using the following syntax:
+
 python3 opt/homebrew/Cellar/nginx/1.21.4/Klein-Clientside/Klein/dev/createNewBook.py bookName
+
 where "bookName" is the name of your new book.
