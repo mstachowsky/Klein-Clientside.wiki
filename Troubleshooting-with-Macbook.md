@@ -4,12 +4,19 @@ They are located in `/opt/homebrew/var/log/nginx`.
 # Address already in use
 If you get the error message, 
 `2021/12/24 13:46:41 [emerg] 2166#0: bind() to 0.0.0.0:5000 failed (48: Address already in use)`
+
 This means that a server is already listening to that port. 
+
 If you are using macOS Monterey, the MacBook already uses that port for its Airplay features. You need to turn it off in order to free the port.
+
 Look at this article if you need more explanation: https://nono.ma/port-5000-used-by-control-center-in-macos
+
 If not, then there could be already another nginx server running on that port. 
-Go to the Activity monitor, Networks and search for nginx. If there is an nginx or several nginx servers that are already running, then force quit those servers.
-Then, try restarting nginx by putting sudo nginx into the terminal. If you do not get the error message again, THAT’S GOOD! This means your nginx server is running.
+1. Go to the Activity monitor, Networks 
+2. Search for nginx. 
+3. If there is an nginx or several nginx servers that are already running, then force quit those servers.
+4. Try restarting nginx by putting `sudo nginx` into the terminal. If the terminal does nothing, THAT’S GOOD! This means your nginx server is running. Check using Step 1, 2, and 3.
+
 # Getting a blank screen 
 This means that the html file is not referencing the url that leads to the .bk file.
 Go to the directory where your bookName.html file is. Then run vi bookName.html.
