@@ -52,4 +52,6 @@ For more information, please refer to this [article](https://mattsegal.dev/nginx
 
 Also, it must be said that the current Klein that is installed on the server computer(last accessed on 2021-04-07) is on Ubuntu, and so the steps for installing the Klein server should differ on a different OS.
 
+Furthermore, if you are using a temporary IP address, keep in mind that you will have to change the IP address in the servers accordingly.
+
 Please go here to set up the Nginx server.
