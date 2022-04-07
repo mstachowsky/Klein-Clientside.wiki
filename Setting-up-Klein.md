@@ -45,6 +45,6 @@ However, it must be said that the current Klein that is installed on the server 
 
 Furthermore, if you are using a temporary IP address, keep in mind that you will have to change the IP address in the servers accordingly.
 
-Please go here to set up the Nginx server.
+Please go [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein-with-the-Nginx-Local-Server) to set up the Nginx server.
 
-Then, go here to set up the UWSGI server and connect the two.
+Then, go [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein-with-UWSGI-server) to set up the UWSGI server and connect the two.
