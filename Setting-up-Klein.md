@@ -50,7 +50,9 @@ This is done by first, installing a gateway interface to communicate with the Ng
 
 For more information, please refer to this [article](https://mattsegal.dev/nginx-django-reverse-proxy-config.html) which clearly explains the connection between the Nginx server and Django applications.
 
-Also, it must be said that the current Klein that is installed on the server computer(last accessed on 2021-04-07) is on Ubuntu, and so the steps for installing the Klein server should differ on a different OS.
+There is also this [article](https://medium.com/analytics-vidhya/what-is-wsgi-web-server-gateway-interface-ed2d290449e) that explains what a WSGI server is.
+
+However, it must be said that the current Klein that is installed on the server computer(last accessed on 2021-04-07) is on Ubuntu, and so the steps for installing the Klein server should differ on a different OS.
 
 Furthermore, if you are using a temporary IP address, keep in mind that you will have to change the IP address in the servers accordingly.
 
