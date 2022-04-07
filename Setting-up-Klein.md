@@ -22,12 +22,9 @@ This file must contain the following lines.  It is best to modify the one suppli
 
 ```
 [Paths]
-devRoot =  devRootFolder
 bookRoot =  bookRootFolder
 htmlPath = htmlPath
 ```
-
-Replace `devRootFolder` with the absolute path to `devRoot`
 
 Replace `bookRootFolder` with the absolute path to `bookRoot`
 
