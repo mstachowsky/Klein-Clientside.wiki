@@ -46,4 +46,11 @@ For example, mstachowsky uses the web address `https://www.eng.uwaterloo.ca/~mst
 
 ## Setting up Klein: Server stuff
 
-This is highly experimental and will be updated later.
+In order to set up a server in Klein, you would need to first establish a connection between the Django applications and the Nginx server.
+This is done by first, installing a gateway interface to communicate with the Nginx server (e.g. an uWSGI server) and then, configuring all servers to connect through either a fixed or temporary IP address.
+
+For more information, please refer to this [article](https://mattsegal.dev/nginx-django-reverse-proxy-config.html) which clearly explains the connection between the Nginx server and Django applications.
+
+Also, it must be said that the current Klein that is installed on the server computer(last accessed on 2021-04-07) is on Ubuntu, and so the steps for installing the Klein server should differ on a different OS.
+
+Please go here to set up the Nginx server.
