@@ -13,14 +13,6 @@ Klein is set up to work with the following folder structure:
      - `createNewBook.py`: the Python script that creates a new book and sets up appropriate folders for them
      - `TemplateHTML.html`: the HTML template file that is modified by `createNewBook.py` to display the correct book upon creation
 - `parseToJSON.py`: Turns a md file into a bk file for display
-- `bookRoot`: A folder that will contain other folders that contain the processed book files, the HTML files, and their resources, as well as various Klein scripts.  Within this folder should also be:
-    - `css`: must contain: 
-         - `kleinStyle.css`
-    - `scripts`: A folder holding Klein's scripts.  It must include:
-         - `answerableComponent.js`
-         - `checkForText.js`
-         - `kleinCore.js`
-         - `math.js`
 
 Now that the folder structure is set up go [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein-with-the-Nginx-Local-Server) to set up Klein with the Nginx local server before configuring the `config.ini` file
 
