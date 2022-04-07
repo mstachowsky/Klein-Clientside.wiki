@@ -108,6 +108,37 @@ server {
             index  index.html index.htm;
         }
 ```
+### Ubuntu
+Open conf/nginx.conf and edit the following lines:
+```
+server {
+        listen       80;
+        server_name  localhost;
+
+        #charset koi8-r;
+
+        #access_log  logs/host.access.log  main;
+
+        location / {
+            root   html;
+            index  index.html index.htm;
+        }
+```
+to look like this:
+```
+server {
+        listen       5000;
+        server_name  localhost:5050;
+
+        #charset koi8-r;
+
+        #access_log  logs/host.access.log  main;
+
+        location / {
+            root   Klein;
+            index  index.html index.htm;
+        }
+```
 ## Updating the config.ini and Opening Books
 1. Configure the config.ini file following the steps [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein) 
    * NOTE: http is good for localhost but not for anything over the internet, to host the server using https, you will have to figure it out, otherwise it is recommended to use http.
