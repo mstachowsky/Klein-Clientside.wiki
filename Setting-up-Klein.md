@@ -2,18 +2,17 @@
 
 ## Setting up Klein: Clientside Only
 
-It is assumed that you have a web server that is capable of serving HTML, Javascript, and CSS web pages.  For Clientside only setup no database servers are required.  If you do not have such a server and are using a Microsoft Windows computer, instructions on how to set up Klein in a local development environment using the nginx web server are available.  Follow the instructions on setting up the folder structure below first, then go [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein-with-the-Nginx-Local-Server) to set up the rest.
+It is assumed that you have a web server that is capable of serving HTML, Javascript, and CSS web pages.  For Clientside only setup no database servers are required.  If you do not have such a server and are using a Microsoft Windows computer, instructions on how to set up Klein in a local development environment using the Nginx web server are available.  Follow the instructions on setting up the folder structure below first, then go [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein-with-the-Nginx-Local-Server) to set up the rest.
 
 ### Folder Structure
 
 Klein is set up to work with the following folder structure:
 
-- `dev`: A folder that will contains all authoring-dependent files.  Within this folder should also be:
+- `dev`: A folder that will contain all authoring-dependent files.  Within this folder should also be:
      - `config.ini`: the configuration file (see below)
      - `createNewBook.py`: the Python script that creates a new book and sets up appropriate folders for them
      - `TemplateHTML.html`: the HTML template file that is modified by `createNewBook.py` to display the correct book upon creation
-     - `devRoot`: A folder containing sub-folders that contain the book authoring files you will be working on.  You will not make new folders here by hand.  This is the `devRoot` folder used by the script `createNewBook.py` to create new book files.  Within this folder must be the following file:
-          - `parseToJSON.py`: Turns a md file into a bk file for display
+- `parseToJSON.py`: Turns a md file into a bk file for display
 - `bookRoot`: A folder that will contain other folders that contain the processed book files, the HTML files, and their resources, as well as various Klein scripts.  Within this folder should also be:
     - `css`: must contain: 
          - `kleinStyle.css`
