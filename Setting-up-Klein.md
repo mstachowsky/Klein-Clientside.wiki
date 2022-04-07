@@ -44,7 +44,7 @@ Replace `htmlPath` with the web address to your server (htmlpath would be http:/
 
 For example, mstachowsky uses the web address `https://www.eng.uwaterloo.ca/~mstachow/books/`.  Then, a specific book's address might be: `https://www.eng.uwaterloo.ca/~mstachow/books/specificBook/res/specificBook.html`.  The `createNewBooks.py` file automatically adds the last part upon book creation. 
 
-## Setting up Klein: Server stuff
+## Setting up Klein: Serverside Only
 
 In order to set up a server in Klein, you would need to first establish a connection between the Django applications and the Nginx server.
 This is done by first, installing a gateway interface to communicate with the Nginx server (e.g. an uWSGI server) and then, configuring all servers to connect through either a fixed or temporary IP address.
