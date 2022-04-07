@@ -13,7 +13,8 @@ NOTE: Do this after cloning the repo and recreating the [folder structure](https
 
 ### Ubuntu
 1. Install Nginx by typing `sudo apt-get install nginx`
-   * Use this tutorial in "Install and Configure Nginx as a Reverse Proxy": https://www.digitalocean.com/community/tutorials/how-to-serve-django-applications-with-uwsgi-and-nginx-on-ubuntu-16-04#install-and-configure-nginx-as-a-reverse-proxy
+   * Use this [tutorial](https://www.digitalocean.com/community/tutorials/how-to-serve-django-applications-with-uwsgi-and-nginx-on-ubuntu-16-04#install-and-configure-nginx-as-a-reverse-proxy) in "Install and Configure Nginx as a Reverse Proxy"
+
 ## Installing Python3 (if you haven't already)
 1. Install Python3 using this link: https://www.python.org/downloads/
    * Use this tutorial if there is any trouble: https://www.youtube.com/watch?v=uDbDIhR76H4
