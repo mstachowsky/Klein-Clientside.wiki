@@ -146,7 +146,7 @@ server {
         uwsgi_pass      unix:/run/uwsgi/{your project name}.sock;
     }
 }
-
+```
 Check the configuration syntax by typing: `sudo nginx -t` 
 
 If there are no errors with the syntax, then restart your Nginx server to load the new configuration:
