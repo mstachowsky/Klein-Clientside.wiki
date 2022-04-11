@@ -41,8 +41,9 @@ It is only if the user decides to print the book, that the selected images/video
 This is the structure of the book folder after the user decides to print the book.
 
 book_dev
-    |- book.html
-    |- book.bk
-    |- book.md
-    |- res
-         |- images/videos
+
+      |- book.html
+      |- book.bk
+      |- book.md
+      |- res
+           |- images/videos
