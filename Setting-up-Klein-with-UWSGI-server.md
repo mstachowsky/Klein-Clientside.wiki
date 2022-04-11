@@ -63,9 +63,7 @@ Make sure to put in the domain name or IP of the corresponding server computer, 
 Next, make sure to reference the path of the static folder for the django application. 
 For example, the path to the static folder of Klein is:
 Klein
-    
     |- klein
-
          |- statics
 
 Therefore, in the settings.py file, the `STATIC_ROOT` would be:
