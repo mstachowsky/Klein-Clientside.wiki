@@ -33,3 +33,16 @@ After pressing the printBook button, you will be prompted to enter the filename 
 
 If you enter a filename that already exists, you will be warned that if you continue, the past book file will be overwritten by the new book file.
 
+## Media Folder structure for Editors
+The image and video features for both Editors have drag-and-drop capabilities enabled, which means that the user only has to drag the image or video over the image or video feature and press the submit button in order to preview the image/video and temporarily save said image/video in the statics folder in Klein.
+
+It is only if the user decides to print the book, that the selected images/videos are transferred to their own resource folder in their books. This allows for better organization of the media and avoids overwriting of images/videos with duplicate names.
+
+This is the structure of the book folder after the user decides to print the book.
+
+book_dev
+    |- book.html
+    |- book.bk
+    |- book.md
+    |- res
+         |- images/videos
