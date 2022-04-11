@@ -77,6 +77,7 @@ After configuring the uWSGI and hopefully, the Nginx servers, you should now be 
 
 Check by using `http://{your IP address}:5000`. 
 The Nginx default page shouldn't appear, but an error page showing `Page not Found` should.
+
 ![Screen Shot 2022-04-10 at 11 52 02 PM (2)](https://user-images.githubusercontent.com/91574987/162662423-c6cbdeb9-3921-4d4e-b615-36b7a6d64a82.png)
 If you see this page, then you have successfully connected the Nginx server with the uWSGI server.
 
