@@ -45,19 +45,13 @@ As of 2021-04-10, the folder structure of Klein in the server computer is:
 
 Klein
 
-  | - Assignment Editor
-
-  | - Book Editor
-
-  | - dev
-
-  | - klein
-
-  | - serverside
-
-  | - README
-
-  | - LICENCE
+    | - Assignment Editor
+    | - Book Editor
+    | - dev
+    | - klein
+    | - serverside
+    | - README
+    | - LICENCE
 
 ## Nginx Folder Structure
 ### MacBook
