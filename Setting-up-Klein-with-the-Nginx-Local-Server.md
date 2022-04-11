@@ -154,7 +154,6 @@ Check the configuration syntax by typing: `sudo nginx -t`
 If there are no errors with the syntax, then restart your Nginx server to load the new configuration:
 `sudo systemctl restart nginx`
 
-```
 Next, you need to link this server configuration file to Nginx's `sites-enabled` directory to enable them using
 `sudo ln -s /etc/nginx/sites-available/{your project name} /etc/nginx/sites-enabled`
 
