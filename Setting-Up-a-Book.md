@@ -22,6 +22,9 @@ Usually you should not be doing all of the steps required to set up a book manua
 
 where "bookName" is the name of your new book.
 
+## Ubuntu
+In the server computer, all the functions above are handled in the Assignment/Book Editors.
+
 ***
 
 Note: "bookName" can also be a path to a book like `Folder/SubFolder/Bookname`. This will create a folder named "Folder" and a folder named "SubFolder" in "Folder", in which the book "Bookname" will be created.
@@ -32,9 +35,6 @@ When that script is run, the following will happen:
 2. A markdown file "bookName.md" is placed into the `devRoot/bookName_dev` folder.  This is where you do your authoring.
 3. A parsing file, called `parse.bat` (Windows) or `parse.sh` (Linux) is placed into the `devRoot/bookName_dev` folder.  This is the file you run to process and move the book file once you are done authoring
 4. An HTML file, "bookName.html", is created and placed into the `bookRoot/bookName` folder.  This HTML file is fully set up to display your book to students and may be linked to directly once the appropriate `parse` script has been run
-
-## Ubuntu
-In the server computer, all the functions above are handled in the Assignment/Book Editors.
 
 ### Parsing
 
