@@ -42,13 +42,28 @@ NOTE: Do this after cloning the repo and recreating the [folder structure](https
 
 ### Klein Folder Structure in Server Computer
 As of 2021-04-10, the folder structure of Klein in the server computer is:
+
 Klein
+
+
   | - Assignment Editor
+
+
   | - Book Editor
+
+
   | - dev
+
+
   | - klein
+
+
   | - serverside
+
+
   | - README
+
+
   | - LICENCE
 
 ## Nginx Folder Structure
@@ -134,7 +149,7 @@ Create a server block configuration file using `sudo nano /etc/nginx/sites-avail
 ```
 server {
     listen 5000;
-    server_name {IP address of the server computer};
+    server_name {IP address of the server computer}:8000;
 
     location = /favicon.ico { access_log off; log_not_found off; }
     location /static/ {
