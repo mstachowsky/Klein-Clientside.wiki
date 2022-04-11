@@ -1,3 +1,61 @@
-# Installing the necessary servers.
+# Installing the UWSGI server
 
-To install
+Please refer to this [article](https://www.digitalocean.com/community/tutorials/how-to-serve-django-applications-with-uwsgi-and-nginx-on-ubuntu-16-04#setting-up-the-uwsgi-application-server) for more help.
+
+For Ubuntu, install the UWSGI server from Ubuntu's default repositories:
+`sudo -H pip install uwsgi`
+
+# Configuring UWSGI server
+
+First, create a folder to store the configuration files:
+`sudo mkdir -p /etc/uwsgi/sites`
+
+Then, type this into the .ini file that you created in the /etc/uwsgi/sites folder:
+```
+[uwsgi]
+project = {your project name}
+uid = {your user name}
+base = /home/%(uid)
+
+chdir = %(base)/%(project)
+home = %(base)/Env/%(project)
+module = %(project).wsgi:application
+
+master = true
+processes = 5
+
+socket = /run/uwsgi/%(project).sock
+chown-socket = %(uid):www-data
+chmod-socket = 660
+vacuum = true
+```
+
+This will create a socket file in the Klein folder, which is much more secure than using a network port.
+
+To automatically start uWSGI at boot, we will need to create a systemd unit file to manage the uWSGI emperor process.
+
+Create the file in the `/etc/systemd/system` directory, as such:
+`sudo nano /etc/systemd/system/uwsgi.service`
+
+Fill the file with this information:
+```
+[Unit]
+Description=uWSGI Emperor service
+
+[Service]
+ExecStartPre=/bin/bash -c 'mkdir -p /run/uwsgi; chown {your user name}:www-data /run/uwsgi'
+ExecStart=/usr/local/bin/uwsgi --emperor /etc/uwsgi/sites
+Restart=always
+KillSignal=SIGQUIT
+Type=notify
+NotifyAccess=all
+
+[Install]
+WantedBy=multi-user.target
+```
+
+# Configuring Django Applications
+In the settings.py file in Klein or the Django application, there is a list called `ALLOWED_HOSTS`. This allows any domain name or IP in the list to connect with the Django instance.
+
+Make sure to put in the domain name or IP of the corresponding server computer, so that the uWSGI server is able to access the Django application.
+`ALLOWED_HOSTS = ['your_server_domain_or_IP', 'second_domain_or_IP', . . .]` 
