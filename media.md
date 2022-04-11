@@ -12,6 +12,8 @@ or
 
 `width` and `height` are width and height in pixels.  Height is required at the moment for legacy reasons, but will be made optional in the future.  
 
+Update: the parameters width and height are now omitted from the markdown syntax.
+
 `id` is an ID string.  It must be present at the moment but again will be made optional in the future.
 
 # Markdown Update
