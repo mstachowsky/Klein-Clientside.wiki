@@ -47,3 +47,14 @@ book_dev
       |- book.md
       |- res
            |- images/videos
+
+## Improvements and Issues of Editors
+
+While the editors now have some practical use in the making of book files, there is much to be desired with the capabilities of both Editors. 
+
+The major setback with these editors is the MD file parsing method, used to convert the innerHTML content to readable text.
+
+Here are some of the bugs that are yet to be fixed:
+1. Copy and Pasting text into the Editors from an outside source.
+2. Formatting text in between images/videos.
+3. 
