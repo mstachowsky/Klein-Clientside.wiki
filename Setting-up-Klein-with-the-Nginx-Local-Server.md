@@ -18,6 +18,11 @@ NOTE: Do this after cloning the repo and recreating the [folder structure](https
 ## Installing Python3 (if you haven't already)
 1. Install Python3 using this link: https://www.python.org/downloads/
    * Use this tutorial if there is any trouble: https://www.youtube.com/watch?v=uDbDIhR76H4
+2. (Ubuntu) 
+
+   1. `sudo apt-get install python3-pip`
+   2.`sudo apt-get install python-dev`
+
 ### Addition Setup Help
 1. After launching the python setup click the add python to PATH checkbox and then customize the installation
 
