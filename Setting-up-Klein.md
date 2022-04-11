@@ -47,4 +47,4 @@ Furthermore, if you are using a temporary IP address, keep in mind that you will
 
 Please go [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein-with-the-Nginx-Local-Server) to set up the Nginx server.
 
-Then, go [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein-with-UWSGI-server) to set up the UWSGI server and connect the two.
+Then, go [here](https://github.com/mstachowsky/Klein-Clientside/wiki/Setting-up-Klein-with-UWSGI-server) to set up the Django application with the UWSGI server and connect the two.
