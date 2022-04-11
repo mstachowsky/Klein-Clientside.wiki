@@ -7,12 +7,19 @@ This is the structure of both Assignment and Book Editor.
 
 Editor
   |- __pycache__
+
   |- templates
+
          |- book_editor_index.html
+
   |- __init__.py
+
   |- apps.py
+
   |- models.py
+
   |- urls.py
+
   |- views.py
 
 The only significant files in this Django project are views.py for handling MD file parsing, urls.py for URL pattern initialization, and book_editor_index.html as an HTML template. All other files are only present so that Django can recognize bookEditor as a Django project.
