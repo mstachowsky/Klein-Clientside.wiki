@@ -70,3 +70,7 @@ Klein
 
 Therefore, in the settings.py file, the `STATIC_ROOT` would be:
 `STATIC_ROOT = os.path.join(BASE_DIR, 'klein/static/')`
+
+# Running uWSGI server
+After configuring the uWSGI and hopefully, the Nginx servers, you should now be able to connect the two by starting the uWSGI server.
+`sudo systemctl start uwsgi`
