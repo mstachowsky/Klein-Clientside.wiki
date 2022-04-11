@@ -59,3 +59,12 @@ In the settings.py file in Klein or the Django application, there is a list call
 
 Make sure to put in the domain name or IP of the corresponding server computer, so that the uWSGI server is able to access the Django application.
 `ALLOWED_HOSTS = ['your_server_domain_or_IP', 'second_domain_or_IP', . . .]` 
+
+Next, make sure to reference the path of the static folder for the django application. 
+For example, the path to the static folder of Klein is:
+Klein
+    |- klein
+         |- statics
+
+Therefore, in the settings.py file, the `STATIC_ROOT` would be:
+`STATIC_ROOT = os.path.join(BASE_DIR, 'klein/static/')`
