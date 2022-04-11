@@ -57,4 +57,3 @@ The major setback with these editors is the MD file parsing method, used to conv
 Here are some of the bugs that are yet to be fixed:
 1. Copy and Pasting text into the Editors from an outside source.
 2. Formatting text in between images/videos.
-3. 
